@@ -1,5 +1,0 @@
-Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC,Train(s),Inf(ms)
-Logistic Regression,0.8068,0.8228,0.6103,0.7008,0.8619,3.88,75.1
-Random Forest,0.8394,0.8736,0.6629,0.7538,0.9177,10.44,317.1
-XGBoost,0.853,0.855,0.7268,0.7857,0.9261,7.09,203.2
-LightGBM,0.8533,0.8572,0.7251,0.7856,0.9254,3.46,379.1
